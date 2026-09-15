@@ -1,0 +1,67 @@
+{
+  "run_id": "noise10_f100_seed0_a8dffd3937da",
+  "config": {
+    "data_root": "/home/kimi/gscv2",
+    "frac": 1.0,
+    "max_per_class": null,
+    "epochs": 4,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 0,
+    "widths": "16,24,32,40",
+    "tag": "noise10_f100",
+    "num_workers": 1,
+    "resume": true,
+    "ckpt_batches": 100,
+    "label_noise": 0.1,
+    "selection_manifest": null
+  },
+  "device": "cpu",
+  "epochs_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9639,
+      "val_acc": 0.826,
+      "epoch_sec": 547.9
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8891,
+      "val_acc": 0.8519,
+      "epoch_sec": 850.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8075,
+      "val_acc": 0.8732,
+      "epoch_sec": 846.7
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7594,
+      "val_acc": 0.9133,
+      "epoch_sec": 851.8
+    }
+  ],
+  "train_size": 88358,
+  "val_size": 10351,
+  "train_class_counts": {
+    "unknown": 48909,
+    "off": 3373,
+    "left": 3450,
+    "no": 3517,
+    "on": 3480,
+    "up": 3404,
+    "stop": 3583,
+    "right": 3445,
+    "go": 3582,
+    "silence": 3515,
+    "yes": 3739,
+    "down": 3586
+  },
+  "params": 39636,
+  "resumed_count": 2,
+  "wall_time_sec": 3100.7,
+  "final_val_acc": 0.9133,
+  "best_val_acc": 0.9133
+}

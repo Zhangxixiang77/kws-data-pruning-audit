@@ -1,0 +1,16 @@
+{
+  "task": "esc50_folds1-4_train_fold5_test",
+  "metric": "best_test_acc",
+  "full": 0.57,
+  "random_0.6": 0.3925,
+  "stratified_top_loss_0.6": 0.39,
+  "hard_minus_random": -0.0025000000000000022,
+  "retention_random": 0.6885964912280702,
+  "retention_hard": 0.6842105263157896,
+  "preregistered_prediction_band": [
+    0.36,
+    0.42
+  ],
+  "preregistered_prediction_source": "trace/rounds_20260801.jsonl#2026-08-02-005",
+  "verdict": "transfer_negative_as_predicted"
+}

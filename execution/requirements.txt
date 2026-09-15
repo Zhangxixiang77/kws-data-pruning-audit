@@ -1,0 +1,5 @@
+# ARM Bundle execution environment (Python 3.10+; verified on 3.12)
+torch==2.8.0
+torchaudio==2.8.0
+# PyYAML only needed by reproduce.py (config parsing)
+pyyaml>=6.0

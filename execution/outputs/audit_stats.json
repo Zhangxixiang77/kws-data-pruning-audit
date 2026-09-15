@@ -1,0 +1,124 @@
+{
+  "files": {
+    "clean_probe_rows": "scores_f100probe_1785522922.json",
+    "n_train_real": 84843
+  },
+  "base_rate_10": 0.10042,
+  "n_flip_10": 8520,
+  "base_rate_20": 0.20039,
+  "n_flip_20": 17002,
+  "subset_flip_rates": {
+    "n10_hard": {
+      "manifest": "n10_stratified_top_loss_0.6_1787452105.json",
+      "size": 50902,
+      "flipped": 8206,
+      "rate": 0.16121
+    },
+    "n10_random": {
+      "manifest": "n10_random_loss_0.6_1787452105.json",
+      "size": 50905,
+      "flipped": 5170,
+      "rate": 0.10156
+    },
+    "n10_easy": {
+      "manifest": "n10_stratified_bottom_loss_0.6_1787452106.json",
+      "size": 50902,
+      "flipped": 489,
+      "rate": 0.00961
+    },
+    "n10_cp_easy": {
+      "manifest": "n10_class_priority_easy_loss_0.6_1787452106.json",
+      "size": 50905,
+      "flipped": 8239,
+      "rate": 0.16185
+    },
+    "n20_hard": {
+      "manifest": "n20_stratified_top_loss_0.6_1787545355.json",
+      "size": 50901,
+      "flipped": 16363,
+      "rate": 0.32147
+    },
+    "n20_random": {
+      "manifest": "n20_random_loss_0.6_1787545355.json",
+      "size": 50905,
+      "flipped": 10255,
+      "rate": 0.20145
+    },
+    "n20_easy": {
+      "manifest": "n20_stratified_bottom_loss_0.6_1787545356.json",
+      "size": 50901,
+      "flipped": 1575,
+      "rate": 0.03094
+    }
+  },
+  "probe_agreement_10": {
+    "noisy_probe_rows": "scores_noise10probe_1787451984.json",
+    "n_common": 84843,
+    "spearman_loss": 0.53704
+  },
+  "hard60_jaccard_clean_vs_noisy10": {
+    "clean_manifest": "r1b_stratified_top_loss_0.6_1785523100.json",
+    "noisy_manifest": "n10_stratified_top_loss_0.6_1787452105.json",
+    "intersection": 38481,
+    "union": 63322,
+    "jaccard": 0.6077
+  },
+  "flip_frac_by_loss_decile_10": [
+    0.0,
+    0.00012,
+    0.00012,
+    0.00024,
+    0.0,
+    0.00047,
+    0.00071,
+    0.00566,
+    0.0917,
+    0.90513
+  ],
+  "global_hard_class_coverage": {
+    "manifest": "r1a_top_k_loss_0.6_1785523099.json",
+    "coverage": {
+      "unknown": 0.548,
+      "off": 0.6566,
+      "left": 0.5262,
+      "on": 0.7511,
+      "up": 0.7839,
+      "right": 0.6505,
+      "stop": 0.325,
+      "go": 0.9916,
+      "no": 0.8911,
+      "yes": 0.4662,
+      "down": 0.8772
+    },
+    "min": 0.325,
+    "max": 0.9916
+  },
+  "flip_frac_by_CLEANprobe_loss_decile_10": [
+    0.0998,
+    0.099,
+    0.1005,
+    0.0994,
+    0.0936,
+    0.0968,
+    0.1085,
+    0.1022,
+    0.1047,
+    0.0997
+  ],
+  "localization_corrected": {
+    "converged_4ep": {
+      "precision_top10": 0.9052,
+      "recall": 0.9014,
+      "meanloss_flip": 4.5303,
+      "meanloss_clean": 0.3605
+    },
+    "early_1ep": {
+      "precision_top10": 0.8238,
+      "recall": 0.8203,
+      "meanloss_flip": 4.5154,
+      "meanloss_clean": 0.6232
+    },
+    "base_rate_10pct": 0.10042,
+    "note": "supersedes buggy rel-path-keyed computation behind old Table IV (10.6%/10.5%)"
+  }
+}

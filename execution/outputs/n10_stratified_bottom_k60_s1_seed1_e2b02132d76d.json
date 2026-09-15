@@ -1,0 +1,72 @@
+{
+  "run_id": "n10_stratified_bottom_k60_s1_seed1_e2b02132d76d",
+  "config": {
+    "data_root": "/home/kimi/gscv2",
+    "frac": 1.0,
+    "max_per_class": null,
+    "epochs": 5,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 1,
+    "widths": "16,24,32,40",
+    "tag": "n10_stratified_bottom_k60_s1",
+    "num_workers": 1,
+    "resume": true,
+    "ckpt_batches": 100,
+    "label_noise": 0.1,
+    "selection_manifest": "/mnt/agents/output/DAI-ICASSP-\u9879\u76ee/arm-bundle/execution/outputs/n10_stratified_bottom_loss_0.6_1787452106.json"
+  },
+  "device": "cpu",
+  "epochs_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7618,
+      "val_acc": 0.7911,
+      "epoch_sec": 504.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2397,
+      "val_acc": 0.8546,
+      "epoch_sec": 500.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.159,
+      "val_acc": 0.848,
+      "epoch_sec": 516.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1198,
+      "val_acc": 0.8904,
+      "epoch_sec": 542.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0955,
+      "val_acc": 0.8999,
+      "epoch_sec": 542.4
+    }
+  ],
+  "train_size": 53011,
+  "val_size": 10351,
+  "train_class_counts": {
+    "unknown": 29345,
+    "off": 2023,
+    "left": 2070,
+    "stop": 2149,
+    "right": 2067,
+    "up": 2042,
+    "on": 2088,
+    "no": 2110,
+    "down": 2151,
+    "go": 2149,
+    "yes": 2243,
+    "silence": 2109
+  },
+  "params": 39636,
+  "wall_time_sec": 2609.2,
+  "final_val_acc": 0.8999,
+  "best_val_acc": 0.8999
+}

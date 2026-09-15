@@ -1,0 +1,44 @@
+{
+  "run_id": "smoke_seed0_6dd91f692c2b",
+  "config": {
+    "data_root": "/tmp/smoke",
+    "frac": 1.0,
+    "max_per_class": 30,
+    "epochs": 1,
+    "batch_size": 32,
+    "lr": 0.001,
+    "seed": 0,
+    "widths": "16,24,32,40",
+    "tag": "smoke",
+    "num_workers": 0
+  },
+  "device": "cpu",
+  "epochs_log": [
+    {
+      "epoch": 1,
+      "train_loss": 2.4169,
+      "val_acc": 0.084,
+      "epoch_sec": 31.0
+    }
+  ],
+  "train_size": 360,
+  "val_size": 4890,
+  "train_class_counts": {
+    "left": 30,
+    "off": 30,
+    "go": 30,
+    "no": 30,
+    "up": 30,
+    "silence": 30,
+    "unknown": 30,
+    "on": 30,
+    "yes": 30,
+    "right": 30,
+    "stop": 30,
+    "down": 30
+  },
+  "params": 39636,
+  "wall_time_sec": 32.8,
+  "final_val_acc": 0.084,
+  "best_val_acc": 0.084
+}

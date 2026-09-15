@@ -1,0 +1,31 @@
+# Headline run config — entry point for the ARM bundle's reproduce.py.
+# Status: REAL. Expected values are computed from execution/outputs/ artifacts
+# (see aggregate_results.py -> data_fraction_curve_gsc.json); single-seed
+# reproduction may deviate within `tolerance` (CPU/GPU nondeterminism).
+experiment: agent_audited_selection
+seed: 0
+data:
+  task: gsc_v2_12class
+  features: {sample_rate: 16000, n_mels: 40, n_fft: 400, hop: 160}
+model:
+  arch: bckwsnet
+  widths: [16, 24, 32, 40]          # 39,636 params
+training:
+  epochs: 8
+  batch_size: 64
+  lr: 0.001
+  optimizer: adam
+  scheduler: cosine
+selection:
+  # discovered by the agent audit loop (trace steps 2026-08-01-010..017):
+  # keep 100% of the 10 command classes, fill the 60% budget with the
+  # highest-loss members of the `unknown` reservoir
+  strategy: class_priority
+  signal: loss
+  keep_frac: 0.6
+expected:
+  delta: 0.0051          # champion - random-60%, seed 0 (submitted runs)
+  retention: 0.9951      # champion / full, seed 0
+evaluation:
+  tolerance: 0.01        # |delta_repro - expected_delta| must be <= this
+  report: [val_acc, test_acc, kept_class_distribution]

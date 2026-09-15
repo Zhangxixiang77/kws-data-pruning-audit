@@ -1,0 +1,90 @@
+{
+  "run_id": "baseline_f060_s2_seed2_beec7d0938c3",
+  "config": {
+    "data_root": "/home/kimi/gscv2",
+    "frac": 0.6,
+    "max_per_class": null,
+    "epochs": 8,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 2,
+    "widths": "16,24,32,40",
+    "tag": "baseline_f060_s2",
+    "num_workers": 1,
+    "resume": true,
+    "ckpt_batches": 400,
+    "selection_manifest": null
+  },
+  "device": "cpu",
+  "epochs_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5985,
+      "val_acc": 0.7668,
+      "epoch_sec": 790.7
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4859,
+      "val_acc": 0.8666,
+      "epoch_sec": 1495.2
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3673,
+      "val_acc": 0.8902,
+      "epoch_sec": 1493.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3057,
+      "val_acc": 0.8847,
+      "epoch_sec": 1494.1
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2581,
+      "val_acc": 0.9107,
+      "epoch_sec": 1503.9
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.2245,
+      "val_acc": 0.9202,
+      "epoch_sec": 602.3
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.2014,
+      "val_acc": 0.9201,
+      "epoch_sec": 1426.8
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.1852,
+      "val_acc": 0.9307,
+      "epoch_sec": 1476.9
+    }
+  ],
+  "train_size": 52746,
+  "val_size": 10351,
+  "train_class_counts": {
+    "unknown": 32444,
+    "no": 1878,
+    "down": 1880,
+    "stop": 1866,
+    "off": 1782,
+    "left": 1822,
+    "yes": 1936,
+    "go": 1863,
+    "on": 1851,
+    "right": 1811,
+    "up": 1768,
+    "silence": 1845
+  },
+  "params": 39636,
+  "resumed_count": 1,
+  "wall_time_sec": 10288.0,
+  "final_val_acc": 0.9307,
+  "best_val_acc": 0.9307
+}
