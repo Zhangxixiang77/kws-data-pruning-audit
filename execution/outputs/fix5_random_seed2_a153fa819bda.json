@@ -1,0 +1,72 @@
+{
+  "run_id": "fix5_random_seed2_a153fa819bda",
+  "config": {
+    "data_root": "/tmp/gscv2",
+    "frac": 0.6,
+    "max_per_class": null,
+    "epochs": 5,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 2,
+    "widths": "16,24,32,40",
+    "tag": "fix5_random",
+    "num_workers": 1,
+    "resume": false,
+    "ckpt_batches": 400,
+    "label_noise": 0.0,
+    "selection_manifest": null
+  },
+  "device": "cpu",
+  "epochs_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9631,
+      "val_acc": 0.7488,
+      "epoch_sec": 190.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4833,
+      "val_acc": 0.8105,
+      "epoch_sec": 183.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3604,
+      "val_acc": 0.8256,
+      "epoch_sec": 179.3
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2911,
+      "val_acc": 0.9038,
+      "epoch_sec": 178.2
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2461,
+      "val_acc": 0.9194,
+      "epoch_sec": 178.5
+    }
+  ],
+  "train_size": 52746,
+  "val_size": 10351,
+  "train_class_counts": {
+    "unknown": 32444,
+    "no": 1878,
+    "down": 1880,
+    "stop": 1866,
+    "off": 1782,
+    "left": 1822,
+    "yes": 1936,
+    "go": 1863,
+    "on": 1851,
+    "right": 1811,
+    "up": 1768,
+    "silence": 1845
+  },
+  "params": 39636,
+  "wall_time_sec": 910.8,
+  "final_val_acc": 0.9194,
+  "best_val_acc": 0.9194
+}
