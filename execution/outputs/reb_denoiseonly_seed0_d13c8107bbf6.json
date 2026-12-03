@@ -1,0 +1,72 @@
+{
+  "run_id": "reb_denoiseonly_seed0_d13c8107bbf6",
+  "config": {
+    "data_root": "/home/kimi/gscv2",
+    "frac": 1.0,
+    "max_per_class": null,
+    "epochs": 5,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 0,
+    "widths": "16,24,32,40",
+    "tag": "reb_denoiseonly",
+    "num_workers": 1,
+    "resume": false,
+    "ckpt_batches": 400,
+    "label_noise": 0.1,
+    "selection_manifest": "outputs/reb_n10_denoise_only.json"
+  },
+  "device": "cpu",
+  "epochs_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7943,
+      "val_acc": 0.842,
+      "epoch_sec": 271.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.37,
+      "val_acc": 0.8209,
+      "epoch_sec": 269.9
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2828,
+      "val_acc": 0.8927,
+      "epoch_sec": 267.6
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2344,
+      "val_acc": 0.9187,
+      "epoch_sec": 266.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2015,
+      "val_acc": 0.9348,
+      "epoch_sec": 266.4
+    }
+  ],
+  "train_size": 79118,
+  "val_size": 10351,
+  "train_class_counts": {
+    "unknown": 48757,
+    "up": 2705,
+    "no": 2780,
+    "yes": 2933,
+    "left": 2696,
+    "stop": 2786,
+    "right": 2686,
+    "go": 2807,
+    "off": 2699,
+    "on": 2747,
+    "down": 2756,
+    "silence": 2759
+  },
+  "params": 39636,
+  "wall_time_sec": 1343.6,
+  "final_val_acc": 0.9348,
+  "best_val_acc": 0.9348
+}

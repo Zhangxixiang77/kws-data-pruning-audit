@@ -1,0 +1,16 @@
+{
+  "scores": "reb_scores_n10_1796284850.json",
+  "probe_checkpoint": "reb_n10probe_seed0_ff2d1ffa96a4.pt",
+  "absolute_root_for_file_keyed_noise": "/home/kimi/gscv2",
+  "n_total_real_wav": 84843,
+  "n_drop": 8484,
+  "n_remainder_real_wav": 76359,
+  "n_denoise_random_real_wav": 45811,
+  "n_flips_total": 8520,
+  "n_flips_dropped": 7746,
+  "flips_dropped_fraction": 0.909155,
+  "remainder_flip_rate": 0.010136,
+  "denoise_random_flip_count": 483,
+  "denoise_random_flip_rate": 0.010543,
+  "note": "Manifest counts cover real WAVs; train_size additionally includes generated silence clips."
+}

@@ -1,0 +1,3 @@
+{"run_id": "reb_denoiseonly_seed0_d13c8107bbf6", "test_acc": 0.93305, "n_test": 11412}
+{"run_id": "reb_denoiserand_seed0_c77f41a56d4b", "test_acc": 0.91588, "n_test": 11412}
+{"run_id": "n10_denoise_hard_k60_seed0_8eab31e88806", "test_acc": 0.91053, "n_test": 11412}
