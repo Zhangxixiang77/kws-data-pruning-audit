@@ -1,0 +1,9 @@
+{"run_id": "fix5_random_seed0_f2f25b4b89cd", "test_acc": 0.91763, "n_test": 11412}
+{"run_id": "fix5_random_seed1_a5e2401e7739", "test_acc": 0.92192, "n_test": 11412}
+{"run_id": "fix5_random_seed2_a153fa819bda", "test_acc": 0.91351, "n_test": 11412}
+{"run_id": "fix5_hard_seed0_866cea3dc58f", "test_acc": 0.91483, "n_test": 11412}
+{"run_id": "fix5_hard_seed1_993bd849cec2", "test_acc": 0.92411, "n_test": 11412}
+{"run_id": "fix5_hard_seed2_d8b93af9b942", "test_acc": 0.91824, "n_test": 11412}
+{"run_id": "fix5_easy_seed0_ba98d1c54ff5", "test_acc": 0.89441, "n_test": 11412}
+{"run_id": "fix5_easy_seed1_df36c301d34a", "test_acc": 0.90396, "n_test": 11412}
+{"run_id": "fix5_easy_seed2_9b3bbf6fc6a3", "test_acc": 0.88994, "n_test": 11412}
