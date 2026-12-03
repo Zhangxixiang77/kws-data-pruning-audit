@@ -1,0 +1,72 @@
+{
+  "run_id": "fix5_easy_seed0_ba98d1c54ff5",
+  "config": {
+    "data_root": "/tmp/gscv2",
+    "frac": 1.0,
+    "max_per_class": null,
+    "epochs": 5,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 0,
+    "widths": "16,24,32,40",
+    "tag": "fix5_easy",
+    "num_workers": 1,
+    "resume": false,
+    "ckpt_batches": 400,
+    "label_noise": 0.0,
+    "selection_manifest": "outputs/r1c_stratified_bottom_loss_0.6_1785523101.json"
+  },
+  "device": "cpu",
+  "epochs_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6379,
+      "val_acc": 0.8105,
+      "epoch_sec": 186.7
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1589,
+      "val_acc": 0.8425,
+      "epoch_sec": 184.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0869,
+      "val_acc": 0.8736,
+      "epoch_sec": 180.9
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0523,
+      "val_acc": 0.8819,
+      "epoch_sec": 178.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0317,
+      "val_acc": 0.8945,
+      "epoch_sec": 177.9
+    }
+  ],
+  "train_size": 52746,
+  "val_size": 10351,
+  "train_class_counts": {
+    "yes": 1936,
+    "off": 1782,
+    "no": 1878,
+    "unknown": 32444,
+    "up": 1768,
+    "down": 1880,
+    "on": 1851,
+    "left": 1822,
+    "go": 1863,
+    "stop": 1866,
+    "right": 1811,
+    "silence": 1845
+  },
+  "params": 39636,
+  "wall_time_sec": 909.1,
+  "final_val_acc": 0.8945,
+  "best_val_acc": 0.8945
+}
