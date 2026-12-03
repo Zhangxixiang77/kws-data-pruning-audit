@@ -1,0 +1,94 @@
+{
+  "purpose": "Separate recovery due to denoising from recovery due to hard pruning (reviewer 22DA)",
+  "protocol": {
+    "label_noise": 0.1,
+    "probe": {
+      "run_id": "reb_n10probe_seed0_ff2d1ffa96a4",
+      "epochs": 4,
+      "seed": 0,
+      "wall_time_sec": 1206.0
+    },
+    "new_controls": "5 epochs, seed 0; final-checkpoint clean test accuracy",
+    "statistical_caution": "The two new controls and original N-E are single-seed; their differences are descriptive, not significance claims."
+  },
+  "manifest_audit": {
+    "scores": "reb_scores_n10_1796284850.json",
+    "probe_checkpoint": "reb_n10probe_seed0_ff2d1ffa96a4.pt",
+    "absolute_root_for_file_keyed_noise": "/home/kimi/gscv2",
+    "n_total_real_wav": 84843,
+    "n_drop": 8484,
+    "n_remainder_real_wav": 76359,
+    "n_denoise_random_real_wav": 45811,
+    "n_flips_total": 8520,
+    "n_flips_dropped": 7746,
+    "flips_dropped_fraction": 0.909155,
+    "remainder_flip_rate": 0.010136,
+    "denoise_random_flip_count": 483,
+    "denoise_random_flip_rate": 0.010543,
+    "note": "Manifest counts cover real WAVs; train_size additionally includes generated silence clips."
+  },
+  "seed0_arms": {
+    "denoise_only_90pct_no_pruning": {
+      "run_id": "reb_denoiseonly_seed0_d13c8107bbf6",
+      "seed": 0,
+      "epochs": 5,
+      "train_size_including_generated_silence": 79118,
+      "val": 0.9348,
+      "test": 0.93305,
+      "wall_time_sec": 1343.6
+    },
+    "denoise_then_random_60pct": {
+      "run_id": "reb_denoiserand_seed0_c77f41a56d4b",
+      "seed": 0,
+      "epochs": 5,
+      "train_size_including_generated_silence": 47466,
+      "val": 0.9174,
+      "test": 0.91588,
+      "wall_time_sec": 843.7
+    },
+    "denoise_then_hard_60pct_original_NE": {
+      "run_id": "n10_denoise_hard_k60_seed0_8eab31e88806",
+      "seed": 0,
+      "epochs": 5,
+      "train_size_including_generated_silence": 47464,
+      "val": 0.9145,
+      "test": 0.91053,
+      "wall_time_sec": 2586.5
+    }
+  },
+  "original_noisy_60pct_controls_3seeds": {
+    "random": {
+      "run_ids": [
+        "n10_random_k60_seed0_7edc91ba50b5",
+        "n10_random_k60_s1_seed1_773c22be09d2",
+        "n10_random_k60_s2_seed2_4673f2ce5a5b"
+      ],
+      "val_mean": 0.9049,
+      "val_std_population": 0.003163,
+      "test_mean": 0.90177,
+      "test_std_population": 0.000813
+    },
+    "hard": {
+      "run_ids": [
+        "n10_stratified_top_k60_seed0_97c531eb56cc",
+        "n10_stratified_top_k60_s1_seed1_2185caf71cb7",
+        "n10_stratified_top_k60_s2_seed2_8c64ab52d0f8"
+      ],
+      "val_mean": 0.859633,
+      "val_std_population": 0.003308,
+      "test_mean": 0.8534,
+      "test_std_population": 0.007565
+    }
+  },
+  "seed0_differences_pt": {
+    "denoise_only_minus_denoise_hard": {
+      "val": 2.03,
+      "test": 2.252
+    },
+    "denoise_random_minus_denoise_hard": {
+      "val": 0.29,
+      "test": 0.535
+    }
+  },
+  "interpretation": "Denoising alone gives strong recovery. At approximately the same 60% budget after denoising, random is above hard on both val and test in seed 0. Thus hard pruning is not necessary for the observed recovery; no multi-seed superiority claim is made."
+}
